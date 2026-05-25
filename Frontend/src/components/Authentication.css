@@ -1,0 +1,178 @@
+/* MAIN CONTAINER */
+.authContainer {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: radial-gradient(circle at 20% 20%, #1e1b4b, transparent 40%),
+              radial-gradient(circle at 80% 30%, #0f172a, transparent 40%),
+              #020617;  
+    background-size: cover;
+    background-position: center;
+}
+
+/* CENTER WRAPPER */
+.authCenter {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* BACK BUTTON */
+.backBtn {
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    font-size: 22px;
+    text-decoration: none;
+    color: white;
+    background-color: #7c4dff;
+    padding: 8px 12px;
+    border-radius: 8px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.backBtn:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* GLASS BOX */
+.authBox {
+    width: 90%;
+    max-width: 400px;
+    padding: 30px;
+    color: white;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+
+/* GLASS EFFECT */
+.glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* TITLE */
+.authBox h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* TABS */
+.tabs {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.tabs button {
+    flex: 1;
+    padding: 10px;
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.tabs button:hover {
+    color: #7c8cff;
+}
+
+.tabs .active {
+    border-bottom: 2px solid #7c8cff;
+}
+
+/* INPUTS */
+.authBox input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.2);
+    background: transparent;
+    color: white;
+    outline: none;
+}
+
+/* INPUT FOCUS */
+.authBox input:focus {
+    border: 1px solid #7c8cff;
+    box-shadow: 0 0 10px rgba(124,140,255,0.4);
+}
+
+/* BUTTON */
+.primaryBtn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: linear-gradient(135deg, #5c6cff, #7c4dff);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primaryBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(92,108,255,0.4);
+}
+
+/* ERROR */
+.error {
+    color: #ff6b6b;
+    font-size: 14px;
+}
+
+/* SUCCESS */
+.success {
+    color: #4caf50;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* =========================
+   MOBILE (<= 768px)
+========================= */
+@media (max-width: 768px) {
+
+    .authBox {
+        max-width: 90%;
+        padding: 25px;
+    }
+
+    .authBox h2 {
+        font-size: 22px;
+    }
+
+    .backBtn {
+        top: 15px;
+        left: 15px;
+    }
+}
+
+/* =========================
+   SMALL MOBILE (<= 480px)
+========================= */
+@media (max-width: 480px) {
+
+    .authBox {
+        padding: 20px;
+    }
+
+    .tabs {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .tabs button {
+        width: 100%;
+    }
+}

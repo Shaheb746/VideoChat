@@ -1,0 +1,92 @@
+.home{
+    padding: 30px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: radial-gradient(circle at 20% 20%, #1e1b4b, transparent 40%),
+              radial-gradient(circle at 80% 30%, #0f172a, transparent 40%),
+              #020617;  
+
+}
+.home h1 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 16px;
+}
+.home p {
+    font-size: 1.2rem;
+    color: #666;
+}
+
+.home-body {
+    padding: 24px;
+    background: rgba(112, 112, 112, 0.325);
+    border-radius: 12px;
+    margin: 20px 0px;
+    box-shadow: 0 6px 30px rgba(0,0,0,0.12);
+}
+
+.welcome h1 {
+    color: #ffffff;
+}
+
+.quick-connect .connect-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.connect-input {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.btn {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background: #f3f4f6;
+    cursor: pointer;
+}
+.btn.primary {
+    background: linear-gradient(90deg,#4f46e5,#7c3aed);
+    color: white;
+    border: none;
+}
+.btn.small { padding: 6px 8px; font-size: 0.9rem; }
+.btn.danger { background: #fee2e2; border-color: #fca5a5; }
+
+.call-history {
+    margin: 50px 0px;
+}
+.history-list { margin:20px 0px ; }
+.history-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: #fff;
+    border: 1px solid #eee;
+    margin-bottom: 8px;
+}
+.history-id { font-weight: 600; color: black; }
+.history-when { font-size: 0.9rem; color: #666; }
+
+.more-features .features-row { display:flex; gap:12px; flex-wrap:wrap; margin-top:8px; }
+.schedule-form { display:flex; gap:8px; margin-top:10px; flex-wrap:wrap; }
+.schedule-form input { padding:8px 10px; border-radius:8px; border:1px solid #ddd; }
+.muted { color: #777; padding: 8px 0; }
+
+@media (max-width: 768px) {
+    .home {
+        height: auto;
+    }
+    .connect-row{
+        flex-direction: column;
+    }
+}
+

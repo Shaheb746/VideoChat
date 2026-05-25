@@ -1,0 +1,13 @@
+# frontend
+Frontend/node_modules
+Frontend/build
+Frontend/dist 
+
+
+# backend
+Backend/node_modules
+Backend/dist
+
+Backend/.env
+
+

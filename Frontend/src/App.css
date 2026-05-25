@@ -1,0 +1,299 @@
+.landingPageContainer {
+    height: 100vh;
+    width: 100%;
+    background: radial-gradient(circle at 20% 20%, #1e1b4b, transparent 40%),
+              radial-gradient(circle at 80% 30%, #0f172a, transparent 40%),
+              #020617;  
+    background-size: cover;
+    background-position: center;
+    padding: 20px 60px;
+    color: white;
+}
+
+/* GLASS EFFECT */
+.glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* LOGIN BUTTON */
+.loginBtn {
+    padding: 8px 18px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #5c6cff, #7c4dff);
+}
+
+/* HAMBURGER ICON (hidden on desktop) */
+.menuIcon {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: white;
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 768px) {
+
+    /* show hamburger */
+    .menuIcon {
+        display: block;
+    }
+
+    /* hide menu initially */
+    .nav-right {
+        position: absolute;
+        top: 70px;
+        right: 20px;
+
+        background: rgba(0,0,0,0.6);
+        backdrop-filter: blur(10px);
+
+        border-radius: 12px;
+        padding: 15px;
+
+        display: none;
+    }
+
+    /* when active (JS toggle) */
+    .nav-right.active {
+        display: block;
+    }
+
+    .nav-right ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+/* LINKS STYLE */
+.nav-right a {
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.nav-right a:hover {
+    color: #7c8cff;
+}
+
+/* LOGIN BUTTON */
+.loginBtn {
+    padding: 8px 18px;
+    border-radius: 8px;
+
+    background: linear-gradient(135deg, #5c6cff, #7c4dff);
+    color: white;
+
+    transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+.loginBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(92,108,255,0.4);
+}
+
+/* BUTTON */
+.loginBtn {
+    padding: 8px 18px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #5c6cff, #7c4dff);
+}
+
+/* BODY */
+.body {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 85%;
+}
+
+/* LEFT */
+.left {
+    width: 45%;
+}
+
+.left h1 {
+    font-size: 58px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.left h1 span {
+    background: linear-gradient(90deg, #5c6cff, #00b0ff);
+
+    /* Standard property */
+    background-clip: text;
+
+    /* For Chrome, Safari */
+    -webkit-background-clip: text;
+
+    /* Makes text transparent so gradient shows */
+    color: transparent;
+
+    /* For Safari */
+    -webkit-text-fill-color: transparent;
+}
+
+.left p {
+    margin-top: 20px;
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+/* CTA BUTTONS */
+.cta {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.authBTN {
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #5c6cff, #7c4dff);
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.authBTN:hover {
+    transform: translateY(-3px);
+}
+
+.guestBTN {
+    padding: 12px 24px;
+    border: 1px solid rgba(132, 132, 132, 0.5);
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+}
+
+/* RIGHT */
+.right {
+    width: 50%;
+    padding: 10px;
+}
+
+.right img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* =========================
+   TABLET (<= 1024px)
+========================= */
+@media (max-width: 1024px) {
+
+    .landingPageContainer {
+        padding: 20px 30px;
+    }
+
+    .left h1 {
+        font-size: 42px;
+    }
+
+    .left p {
+        font-size: 16px;
+    }
+
+    .body {
+        gap: 20px;
+    }
+
+    .right {
+        width: 50%;
+    }
+
+    .left {
+        width: 50%;
+    }
+}
+
+
+/* =========================
+   MOBILE (<= 768px)
+========================= */
+@media (max-width: 768px) {
+
+    .landingPageContainer {
+        padding: 15px 20px;
+    }
+
+    /* BODY STACK */
+    .body {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        margin-top: 30px;
+    }
+
+    .left {
+        width: 100%;
+    }
+
+    .right {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    /* TEXT */
+    .left h1 {
+        font-size: 32px;
+    }
+
+    .left p {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    /* BUTTONS CENTER */
+    .cta {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE (<= 480px)
+========================= */
+@media (max-width: 480px) {
+
+    .left h1 {
+        font-size: 26px;
+    }
+
+    .nav-left h2 {
+        font-size: 22px;
+    }
+
+    .nav-right ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .loginBtn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .cta {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .authBTN,
+    .guestBTN {
+        width: 100%;
+        text-align: center;
+    }
+}

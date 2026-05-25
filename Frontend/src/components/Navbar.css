@@ -1,0 +1,95 @@
+.navBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  position: relative;
+}
+
+/* Navbar Left */
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+/* Logo Styling */
+.logo {
+  width: 130px;
+  height: auto;
+  object-fit: contain;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover Effect */
+.logo:hover {
+  transform: scale(1.05);
+}
+
+
+/* Desktop menu */
+.nav-right ul {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  list-style: none;
+  margin-bottom: 0px;
+}
+
+.nav-right ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.loginBtn {
+  padding: 8px 16px;
+  background: #4f46e5;
+  border-radius: 8px;
+}
+.logoutBtn {
+  padding: 8px 16px;
+  background: #ef4444;
+  border-radius: 8px;
+  color: white;
+  border: none;
+}
+.logoutBtn:hover { opacity: 0.9; transform: translateY(-1px); }
+/* Hamburger icon */
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-right {
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    width: 200px;
+    display: none;
+    padding: 15px;
+  }
+
+  .nav-right.active {
+    display: block;
+  }
+
+  .nav-right ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .logo {
+    width: 140px;
+  }
+}
