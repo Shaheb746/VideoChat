@@ -12,7 +12,7 @@ export default function Navbar() {
   return (
     <nav className="glass navBar">
       <div className="nav-left">
-        <img className="logo" src="/images/logo.png" alt="logo" />
+        <img className="logo" src="/logo.png" alt="logo" />
       </div>
 
       <div className="menu-icon" onClick={() => setMenuOpen(!menuOpen)}>
