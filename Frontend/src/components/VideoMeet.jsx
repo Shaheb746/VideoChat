@@ -461,7 +461,7 @@ const VideoMeet = () => {
 
     let connectToSocketServer = () => { 
       if (socketRef.current) return;
-      socketRef.current = io.connect(serverUrl,{secure: true})
+      socketRef.current = io.connect(serverUrl, { transports: ["websocket"], secure: true });
       socketRef.current.on("signal", gotMessageFromServer)
       socketRef.current.on("room-full", () => {
 
