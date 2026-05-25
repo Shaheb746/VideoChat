@@ -31,6 +31,8 @@ const LandingPage = () => {
 
   }, []);
 
+  let randomNum = Math.floor(Math.random() * 100000);
+
   return (
     <div className='landingPageContainer'>
       
@@ -53,7 +55,7 @@ const LandingPage = () => {
               Get Started
             </Link>
 
-            <Link to="/room/guest" className="guestBTN">
+            <Link to={`/room/${randomNum}`} className="guestBTN">
               For Guset
             </Link>
           </div>
