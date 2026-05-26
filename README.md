@@ -258,23 +258,27 @@ git clone https://github.com/yourusername/videocat.git
 
 # Install Frontend Dependencies
 ```
-cd client
+cd Frontend
 npm install
 ```
 
 # Install Backend Dependencies
 ```
-cd server
+cd Backend
 npm install
 ```
 
 # ▶️ Run Application
+Run Backend
+```
+npm run dev
+```
 Run Frontend
 ```
 npm run dev
 ```
 
-# 🌐 live : ![Video-Chat](https://video-chat-frontend-zssl.onrender.com/)
+# 🌐 live : [Video-Chat](https://video-chat-frontend-zssl.onrender.com/)
 
 # 🌐 Browser Support
 ```
