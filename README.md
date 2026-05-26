@@ -2,11 +2,7 @@
 
 > A Modern Real-Time Video Conferencing Platform built using WebRTC, React, Node.js, and Socket.IO.
 
-![Landing](https://raw.githubusercontent.com/Shaheb746/VideoChat/main/Frontend/public/landing.png)
-
-![Meeting](https://raw.githubusercontent.com/Shaheb746/VideoChat/main/Frontend/public/meeting.png)
-
-![Dashboard](https://raw.githubusercontent.com/Shaheb746/VideoChat/main/Frontend/public/dashboard.png)
+![Landing Page](./Frontend/src/assets/landing.png)
 
 ---
 
@@ -277,6 +273,8 @@ Run Frontend
 ```
 npm run dev
 ```
+
+# 🌐 live : ![Video-Chat](https://video-chat-frontend-zssl.onrender.com/)
 
 # 🌐 Browser Support
 ```
