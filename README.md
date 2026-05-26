@@ -1,4 +1,4 @@
-# 🎥 VideoCat
+# 🎥 VideoChat
 
 > A Modern Real-Time Video Conferencing Platform built using WebRTC, React, Node.js, and Socket.IO.
 
@@ -30,7 +30,7 @@
 
 # 🧠 About The Project
 
-VideoCat is a modern browser-based video conferencing platform that allows users to communicate in real-time using audio, video, and chat features.
+VideoChat is a modern browser-based video conferencing platform that allows users to communicate in real-time using audio, video, and chat features.
 
 The application uses WebRTC for peer-to-peer media communication and Socket.IO for signaling between connected users.
 
@@ -145,7 +145,7 @@ Socket.IO exchanges:
 
 # 📂 Folder Structure
 ```
-  VideoCat/
+  VideoChat/
 │
 ├── Backend/
 │   ├── app/
@@ -253,7 +253,7 @@ VideoCat supports:
 # 🚀 Installation Guide
 Clone Repository
 ```
-git clone https://github.com/yourusername/videocat.git
+git clone https://github.com/Shaheb746/VideoChat.git
 ```
 
 # Install Frontend Dependencies
@@ -284,10 +284,10 @@ npm run dev
 ```
 | Browser | Support |
 | ------- | ------- |
-| Chrome  | ✅       |
-| Edge    | ✅       |
-| Firefox | ✅       |
-| Brave   | ✅       |
+| Chrome  | ✅      |
+| Edge    | ✅      |
+| Firefox | ✅      |
+| Brave   | ✅      |
 
 ```
 
